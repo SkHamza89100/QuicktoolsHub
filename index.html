@@ -1,0 +1,180 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Free online calculator, GST calculator, age calculator, QR code generator, word counter and text tools.">
+<title>QuickTools Hub — Free Online Tools</title>
+<style>
+:root{--bg:#f7f8fc;--card:#fff;--text:#172033;--muted:#697386;--line:#e7eaf2;--primary:#5546e8;--soft:#efedff;--shadow:0 10px 30px #26315a0c}
+[data-theme=dark]{--bg:#111522;--card:#1b2233;--text:#f1f4ff;--muted:#aab3c6;--line:#30394d;--primary:#a59cff;--soft:#302c52;--shadow:0 10px 30px #0002}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}.wrap{max-width:1160px;margin:auto;padding:0 22px}
+header{background:var(--card);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;font-size:20px;letter-spacing:-.6px}.logo{width:38px;height:38px;border-radius:12px;background:linear-gradient(135deg,#7668ff,#3b2dcc);display:grid;place-items:center;color:white;font-weight:900}.navright{display:flex;align-items:center;gap:12px}.pill,.btn{border:1px solid var(--line);border-radius:12px;padding:10px 14px;background:var(--card);color:var(--text)}.btn.primary{background:var(--primary);color:white;border-color:var(--primary);font-weight:700}.hero{padding:58px 0 32px;text-align:center;background:radial-gradient(ellipse at top,#e7e4ff 0%,transparent 58%)}[data-theme=dark] .hero{background:radial-gradient(ellipse at top,#292448 0%,transparent 60%)}.eyebrow{display:inline-flex;border-radius:999px;background:var(--soft);color:var(--primary);padding:6px 12px;font-weight:750;font-size:12px}.hero h1{font-size:clamp(34px,5vw,55px);line-height:1.08;letter-spacing:-2px;margin:18px auto 14px;max-width:760px}.hero p{color:var(--muted);font-size:17px;margin:0 auto 24px;max-width:610px}.search{display:flex;max-width:620px;margin:0 auto;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:7px;box-shadow:var(--shadow)}.search input{border:0;outline:0;background:transparent;color:var(--text);padding:12px;flex:1;min-width:0}.search button{border:0;border-radius:11px;background:var(--primary);color:#fff;padding:0 20px;font-weight:700}.section{padding:30px 0}.sectionhead{display:flex;justify-content:space-between;align-items:end;gap:12px;margin-bottom:18px}.sectionhead h2{margin:0;font-size:24px;letter-spacing:-.7px}.sectionhead p{margin:4px 0 0;color:var(--muted)}.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 20px}.chip{border:1px solid var(--line);background:var(--card);color:var(--muted);border-radius:999px;padding:8px 13px}.chip.active{background:var(--soft);color:var(--primary);border-color:transparent;font-weight:700}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.toolcard{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px;text-align:left;box-shadow:var(--shadow);transition:transform .15s,border-color .15s;color:var(--text);width:100%}.toolcard:hover{transform:translateY(-3px);border-color:var(--primary)}.toolicon{width:44px;height:44px;border-radius:14px;background:var(--soft);display:grid;place-items:center;font-size:22px;margin-bottom:14px}.toolcard strong{display:block;font-size:15px;margin-bottom:5px}.toolcard span{color:var(--muted);font-size:13px;display:block}.workspace{display:none;padding:32px 0 60px}.workspace.active{display:block}.back{margin-bottom:18px}.panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:24px;box-shadow:var(--shadow);max-width:800px}.panel h2{margin:0 0 4px;font-size:27px}.panel .sub{color:var(--muted);margin:0 0 22px}.field{display:flex;flex-direction:column;gap:7px;margin:14px 0}.field label{font-size:13px;font-weight:750}.field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:11px;background:var(--bg);color:var(--text);padding:12px;outline-color:var(--primary)}textarea{min-height:150px;resize:vertical}.row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.actions{display:flex;flex-wrap:wrap;gap:9px;margin-top:16px}.result{margin-top:18px;padding:16px;border-radius:13px;background:var(--soft);overflow-wrap:anywhere}.result b{font-size:20px}.result small{display:block;color:var(--muted);margin-top:5px}.hidden{display:none!important}.calc{max-width:340px}.calcdisplay{width:100%;font-size:28px;text-align:right;padding:18px;border-radius:12px;border:1px solid var(--line);background:var(--bg);color:var(--text);margin-bottom:10px}.keygrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}.keygrid button{padding:15px 5px;border:1px solid var(--line);background:var(--bg);color:var(--text);border-radius:11px;font-weight:700}.keygrid .op{background:var(--soft);color:var(--primary)}footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-size:13px}.footrow{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}.note{font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:850px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:620px){.wrap{padding:0 15px}.nav{height:62px}.brand{font-size:17px}.hero{padding:42px 0 22px}.hero h1{letter-spacing:-1.2px}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.toolcard{padding:14px}.toolicon{width:40px;height:40px}.sectionhead{align-items:start;flex-direction:column}.panel{padding:17px}.row{grid-template-columns:1fr}.navright .navlabel{display:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><div class="brand"><div class="logo">Q</div>QuickTools <span style="color:var(--primary)">Hub</span></div><div class="navright"><button class="pill" id="homeBtn">All tools</button><button class="pill" id="themeBtn" aria-label="Toggle dark mode">☾</button></div></div></header>
+<main id="home">
+<section class="hero"><div class="wrap"><span class="eyebrow">✦ FREE ONLINE UTILITIES</span><h1>Everyday tasks,<br><span style="color:var(--primary)">made simple.</span></h1><p>Useful tools for calculations, QR codes and text — quick, simple and right in your browser.</p><div class="search"><input id="search" placeholder="Search tools, e.g. GST calculator..." aria-label="Search tools"><button id="searchClear">Search</button></div></div></section>
+<section class="section wrap"><div class="sectionhead"><div><h2>Explore tools</h2><p>Choose a tool to get started.</p></div><span id="count" class="note"></span></div><div class="chips" id="chips"><button class="chip active" data-cat="All">All tools</button><button class="chip" data-cat="Image Tools">Image Tools</button><button class="chip" data-cat="Calculators">Calculators</button><button class="chip" data-cat="QR & Generators">QR & Generators</button><button class="chip" data-cat="Text Tools">Text Tools</button></div><div class="grid" id="toolGrid"></div></section>
+</main>
+<section id="workspace" class="workspace"><div class="wrap"><button class="btn back" id="backBtn">← Back to all tools</button><div id="toolPanel" class="panel"></div></div></section>
+<footer><div class="wrap footrow"><div><strong style="color:var(--text)">QuickTools Hub</strong><br>Free online tools for everyday tasks.</div><div>Privacy-first · No account required</div><div>© <span id="year"></span> QuickTools Hub</div></div></footer>
+<script>
+document.addEventListener('DOMContentLoaded', function () {
+const tools=[
+{id:'image-converter',name:'Image Converter',cat:'Image Tools',icon:'🖼️',desc:'Convert images between JPG, PNG and WebP.'},
+{id:'image-pdf',name:'Image to PDF Converter',cat:'Image Tools',icon:'📄',desc:'Combine multiple images into one PDF document.'},
+{id:'background-remover',name:'Image Background Remover',cat:'Image Tools',icon:'✂️',desc:'Try automatic background removal in your browser.'},
+{id:'watermark',name:'Image Watermark Tool',cat:'Image Tools',icon:'©️',desc:'Add a text watermark to your image.'},
+{id:'calculator',name:'Basic Calculator',cat:'Calculators',icon:'🧮',desc:'Quick arithmetic for everyday maths.'},
+{id:'scientific',name:'Scientific Calculator',cat:'Calculators',icon:'📐',desc:'Evaluate expressions, powers and roots.'},
+{id:'percentage',name:'Percentage Calculator',cat:'Calculators',icon:'％',desc:'Calculate percentages in seconds.'},
+{id:'discount',name:'Discount Calculator',cat:'Calculators',icon:'🏷️',desc:'Find sale price and money saved.'},
+{id:'gst',name:'GST Calculator',cat:'Calculators',icon:'🇮🇳',desc:'Add or extract Indian GST from a price.'},
+{id:'age',name:'Age Calculator',cat:'Calculators',icon:'🎂',desc:'Calculate your age from date of birth.'},
+{id:'date',name:'Date Difference',cat:'Calculators',icon:'📅',desc:'Find days between two dates.'},
+{id:'emi',name:'EMI Calculator',cat:'Calculators',icon:'🏦',desc:'Estimate monthly loan repayments.'},
+{id:'profit',name:'Profit Margin Calculator',cat:'Calculators',icon:'📈',desc:'Calculate profit and margin.'},
+{id:'average',name:'Average Calculator',cat:'Calculators',icon:'➗',desc:'Find the average of a list of numbers.'},
+{id:'qr',name:'QR Code Generator',cat:'QR & Generators',icon:'▦',desc:'Create a downloadable QR code.'},
+{id:'word',name:'Word Counter',cat:'Text Tools',icon:'📝',desc:'Count words, characters and sentences.'},
+{id:'spaces',name:'Remove Extra Spaces',cat:'Text Tools',icon:'↔️',desc:'Clean up spaces and blank lines.'},
+{id:'duplicates',name:'Remove Duplicate Lines',cat:'Text Tools',icon:'☷',desc:'Keep only unique lines.'},
+{id:'sort',name:'Sort Text Lines',cat:'Text Tools',icon:'↕️',desc:'Sort lines alphabetically.'},
+{id:'json',name:'JSON Formatter',cat:'Text Tools',icon:'{}',desc:'Format and validate JSON data.'},
+{id:'password',name:'Password Generator',cat:'QR & Generators',icon:'🔑',desc:'Generate a random strong password.'},
+];
+let category='All';
+const grid=document.getElementById('toolGrid'), search=document.getElementById('search');
+function render(){let q=search.value.trim().toLowerCase();let list=tools.filter(t=>(category==='All'||t.cat===category)&&(!q||(t.name+' '+t.desc+' '+t.cat).toLowerCase().includes(q)));grid.innerHTML=list.map(t=>`<button class="toolcard" data-tool="${t.id}"><div class="toolicon">${t.icon}</div><strong>${t.name}</strong><span>${t.desc}</span></button>`).join('');document.getElementById('count').textContent=list.length+' tools';grid.querySelectorAll('[data-tool]').forEach(b=>b.onclick=()=>openTool(b.dataset.tool))}
+document.getElementById('chips').querySelectorAll('button').forEach(b=>b.onclick=()=>{category=b.dataset.cat;document.querySelectorAll('.chip').forEach(x=>x.classList.toggle('active',x===b));render()});
+search.oninput=render;document.getElementById('searchClear').onclick=()=>{search.focus();render()};document.getElementById('homeBtn').onclick=()=>showHome();document.getElementById('backBtn').onclick=showHome;document.getElementById('year').textContent=new Date().getFullYear();
+const themeBtn=document.getElementById('themeBtn');
+let savedTheme='light';
+try { savedTheme=localStorage.getItem('quicktools-theme') || 'light'; } catch(e) {}
+document.documentElement.dataset.theme=savedTheme;
+themeBtn.textContent=savedTheme==='dark'?'☀':'☾';
+themeBtn.title=savedTheme==='dark'?'Switch to light mode':'Switch to dark mode';
+themeBtn.onclick=()=>{const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;themeBtn.textContent=next==='dark'?'☀':'☾';themeBtn.title=next==='dark'?'Switch to light mode':'Switch to dark mode';try{localStorage.setItem('quicktools-theme',next)}catch(e){}};
+function showHome(){document.getElementById('home').style.display='block';document.getElementById('workspace').classList.remove('active');window.scrollTo(0,0)}
+function openTool(id){const t=tools.find(x=>x.id===id);if(!t)return;document.getElementById('home').style.display='none';document.getElementById('workspace').classList.add('active');let p=document.getElementById('toolPanel');p.innerHTML=`<h2>${t.icon} ${t.name}</h2><p class="sub">${t.desc}</p>${toolUI(id)}`;wireTool(id,p);window.scrollTo(0,0)}
+function field(id,label,type='text',placeholder='',value=''){return `<div class="field"><label for="${id}">${label}</label><input id="${id}" type="${type}" placeholder="${placeholder}" value="${value}"></div>`}
+function select(id,label,opts){return `<div class="field"><label for="${id}">${label}</label><select id="${id}">${opts.map(o=>`<option value="${o[0]}">${o[1]}</option>`).join('')}</select></div>`}
+function area(id,label,placeholder='Paste or type text here...'){return `<div class="field"><label for="${id}">${label}</label><textarea id="${id}" placeholder="${placeholder}"></textarea></div>`}
+function result(id='result'){return `<div id="${id}" class="result hidden" aria-live="polite"></div>`}
+function btn(id,label,primary=true){return `<button id="${id}" class="btn ${primary?'primary':''}">${label}</button>`}
+function toolUI(id){
+if(id==='image-converter')return `<div class="field"><label for="file">Choose image</label><input id="file" type="file" accept="image/*"></div>${select('format','Convert to',[['image/jpeg','JPG'],['image/png','PNG'],['image/webp','WebP']])}${field('quality','Quality (JPG/WebP, 0.1–1)','number','0.9','0.9')}${btn('run','Convert image')}${result()}<div id="imagepreview"></div><p class="note">Image processing happens in your browser. Animated images are converted as a still frame.</p>`;
+if(id==='image-pdf')return `<div class="field"><label for="files">Choose one or more images</label><input id="files" type="file" accept="image/jpeg,image/png,image/webp" multiple></div>${select('orientation','PDF page orientation',[['portrait','Portrait'],['landscape','Landscape']])}${select('pagesize','Page size',[['a4','A4'],['letter','Letter'],['fit','Fit image to page']])}${btn('run','Create PDF')}${result()}<p class="note">Images are combined in the order selected. The PDF library loads from a CDN.</p>`;
+if(id==='background-remover')return `<div class="field"><label for="file">Choose an image</label><input id="file" type="file" accept="image/*"></div>${btn('run','Remove background')}${result()}<div id="imagepreview"></div><p class="note">Uses an open-source AI model downloaded to your browser. First use may be slow and requires internet; device memory and browser support can affect results.</p>`;
+if(id==='watermark')return `<div class="field"><label for="file">Choose image</label><input id="file" type="file" accept="image/*"></div>${field('wmtext','Watermark text','text','© Your Brand','© QuickTools Hub')}<div class="row">${field('opacity','Opacity (0.1–1)','number','0.35','0.35')}${field('fontsize','Font size (px)','number','32','32')}</div>${select('position','Position',[['bottom-right','Bottom right'],['bottom-left','Bottom left'],['center','Center'],['top-right','Top right'],['top-left','Top left']])}${btn('run','Add watermark')}${result()}<div id="imagepreview"></div>`;
+if(id==='calculator')return `<div class="calc"><input class="calcdisplay" id="display" value="0" aria-label="Calculator display" readonly><div class="keygrid">${['7','8','9','÷','4','5','6','×','1','2','3','−','C','0','.','+','(',')','⌫','='].map(k=>`<button class="${'÷×−+'.includes(k)?'op':''}" data-key="${k}">${k}</button>`).join('')}</div></div>${result()}`;
+if(id==='scientific')return `${field('expr','Math expression','text','e.g. sqrt(81) + 2^3')}${btn('run','Calculate')}${result()}`;
+if(id==='percentage')return `<div class="row">${field('num','What is this percentage of?','number','e.g. 200')}${field('pct','Percentage (%)','number','e.g. 15')}</div>${btn('run','Calculate percentage')}${result()}`;
+if(id==='discount')return `<div class="row">${field('price','Original price (₹)','number','1000')}${field('pct','Discount (%)','number','20')}</div>${btn('run','Calculate sale price')}${result()}`;
+if(id==='gst')return `<div class="row">${field('amount','Amount (₹)','number','1000')}${select('rate','GST rate',[['0','0%'],['5','5%'],['12','12%'],['18','18%'],['28','28%']])}</div>${select('mode','Calculation mode',[['add','Add GST to base price'],['remove','Extract GST from inclusive price']])}${btn('run','Calculate GST')}${result()}`;
+if(id==='age')return `${field('dob','Date of birth','date')}${field('asof','Calculate age on','date', '',new Date().toISOString().slice(0,10))}${btn('run','Calculate age')}${result()}`;
+if(id==='date')return `<div class="row">${field('start','Start date','date')}${field('end','End date','date')}</div>${btn('run','Calculate difference')}${result()}`;
+if(id==='emi')return `${field('principal','Loan amount (₹)','number','500000') }<div class="row">${field('interest','Annual interest rate (%)','number','9')}${field('months','Loan tenure (months)','number','60')}</div>${btn('run','Calculate EMI')}${result()}`;
+if(id==='profit')return `<div class="row">${field('cost','Cost price (₹)','number','500')}${field('sell','Selling price (₹)','number','800')}</div>${btn('run','Calculate profit')}${result()}`;
+if(id==='average')return `${area('numbers','Numbers separated by commas or spaces','10, 20, 30')}${btn('run','Calculate average')}${result()}`;
+if(id==='qr')return `${field('qrtext','Text or URL','text','https://example.com') }<div class="row">${field('qrsize','Image size (px)','number','300')}${field('qrcolor','QR color (hex)','color','#172033')}</div>${btn('run','Generate QR')}${result()}<div id="qrpreview" style="margin-top:16px"></div>`;
+if(id==='word')return `${area('text','Your text') }<div id="stats" class="result">Start typing to see live counts.</div>${btn('copy','Copy text',false)} ${btn('clear','Clear',false)}`;
+if(['case','spaces','duplicates','sort','reverse','findreplace','reading','slug','json','base64','url','password','lorem','binary'].includes(id)){let extra='';if(id==='findreplace')extra=`<div class="row">${field('find','Find','text','Text to find')}${field('replace','Replace with','text','Replacement')}</div>`;if(id==='base64'||id==='url'||id==='binary')extra=select('mode','Action',[['encode','Encode'],['decode','Decode']]);if(id==='password')extra=field('length','Password length','number','16','16');if(id==='lorem')extra=field('count','Number of paragraphs','number','3','3');if(id==='json')extra='';return `${area('text','Input text')}${extra}${btn('run',id==='password'?'Generate password':id==='lorem'?'Generate text':'Process text')}${result()} ${btn('copy','Copy output',false)} ${btn('clear','Clear',false)}`}
+return '<p>Tool unavailable.</p>'}
+function wireTool(id,p){const $=s=>p.querySelector('#'+s);const show=(html)=>{let r=$('result');if(r){r.classList.remove('hidden');r.innerHTML=html}};const val=s=>$(s)?.value??'';
+if(['image-converter','image-pdf','background-remover','watermark'].includes(id)){
+const download=(blob,name)=>{const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1500)};
+const loadImage=file=>new Promise((resolve,reject)=>{const url=URL.createObjectURL(file);const img=new Image();img.onload=()=>{URL.revokeObjectURL(url);resolve(img)};img.onerror=()=>{URL.revokeObjectURL(url);reject(Error('Could not read this image.'))};img.src=url});
+const canvasBlob=(canvas,type,quality)=>new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(Error('Image export failed. Try another format.')),type,quality));
+$('run').onclick=async()=>{
+try{
+const runBtn=$('run');runBtn.disabled=true;runBtn.textContent='Processing…';
+if(id==='image-converter'){
+const f=$('file').files[0];if(!f)throw Error('Choose an image first.');
+const img=await loadImage(f),c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;c.getContext('2d').drawImage(img,0,0);
+const type=val('format'),q=Math.max(.1,Math.min(1,Number(val('quality'))||.9));const blob=await canvasBlob(c,type,q);const ext=type==='image/jpeg'?'jpg':type==='image/png'?'png':'webp';download(blob,'converted-image.'+ext);show(`<b>Image converted successfully</b><small>${c.width} × ${c.height} pixels · ${(blob.size/1024).toFixed(1)} KB</small>`);
+}
+if(id==='image-pdf'){
+const fs=[...$('files').files];if(!fs.length)throw Error('Choose at least one image.');if(!window.jspdf){await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js')}
+const {jsPDF}=window.jspdf;const orient=val('orientation'),size=val('pagesize');let doc;
+for(let i=0;i<fs.length;i++){
+const file=fs[i];
+if(!file.type.startsWith('image/'))throw Error(`File ${i+1} is not a supported image.`);
+const img=await loadImage(file);const w=img.naturalWidth,h=img.naturalHeight;
+if(!w||!h)throw Error(`Image ${i+1} has invalid dimensions.`);
+// jsPDF can fail on some browsers when passed an HTMLImageElement directly.
+// Convert each selected image to a JPEG data URL first; this also handles PNG/WebP transparency.
+const canvas=document.createElement('canvas');canvas.width=w;canvas.height=h;
+const ctx=canvas.getContext('2d');if(!ctx)throw Error('Your browser could not create an image canvas.');
+ctx.fillStyle='#ffffff';ctx.fillRect(0,0,w,h);ctx.drawImage(img,0,0,w,h);
+const imageData=canvas.toDataURL('image/jpeg',0.95);
+let page=size==='fit'?[w,h]:size==='letter'?'letter':'a4';
+if(!doc){doc=new jsPDF({orientation:orient,unit:size==='fit'?'px':'mm',format:page,compress:true});}
+else doc.addPage(page,orient);
+let pw=doc.internal.pageSize.getWidth(),ph=doc.internal.pageSize.getHeight();
+if(size==='fit'){pw=w;ph=h;}
+const ratio=Math.min(pw/w,ph/h),dw=w*ratio,dh=h*ratio;
+doc.addImage(imageData,'JPEG',(pw-dw)/2,(ph-dh)/2,dw,dh,`image-${i}`,'FAST');
+}
+const blob=doc.output('blob');download(blob,'images.pdf');show(`<b>PDF created</b><small>${fs.length} image(s) combined into one PDF · ${(blob.size/1024).toFixed(1)} KB</small>`);
+}
+if(id==='watermark'){
+const f=$('file').files[0];if(!f)throw Error('Choose an image first.');const img=await loadImage(f),c=document.createElement('canvas');c.width=img.naturalWidth;c.height=img.naturalHeight;const ctx=c.getContext('2d');ctx.drawImage(img,0,0);const text=val('wmtext').trim();if(!text)throw Error('Enter watermark text.');const fs=Math.max(10,Math.min(200,Number(val('fontsize'))||32));ctx.font=`700 ${fs}px Arial`;ctx.fillStyle=`rgba(255,255,255,${Math.max(.1,Math.min(1,Number(val('opacity'))||.35))})`;ctx.strokeStyle='rgba(0,0,0,.35)';ctx.lineWidth=Math.max(1,fs/16);const tw=ctx.measureText(text).width,pad=fs*.6;let x=pad,y=fs+pad;const pos=val('position');if(pos.includes('right'))x=c.width-tw-pad;if(pos.includes('bottom'))y=c.height-pad;if(pos==='center'){x=(c.width-tw)/2;y=c.height/2}ctx.strokeText(text,x,y);ctx.fillText(text,x,y);const blob=await canvasBlob(c,'image/png');download(blob,'watermarked-image.png');show(`<b>Watermark added</b><small>Downloaded as PNG to preserve image quality.</small>`);
+}
+if(id==='background-remover'){
+const f=$('file').files[0];if(!f)throw Error('Choose an image first.');show('<b>Loading background-removal AI…</b><small>This may take a while on first use.</small>');
+const mod=await import('https://esm.sh/@imgly/background-removal@1.4.5');const blob=await mod.removeBackground(f);download(blob,'background-removed.png');show(`<b>Background removal finished</b><small>Downloaded as transparent PNG. Inspect the result before using it.</small>`);
+}
+}catch(e){show(`<b>Could not process image</b><small>${esc(e.message||'Please try another image or check your internet connection.')}</small>`)}
+finally{$('run').disabled=false;$('run').textContent= id==='image-converter'?'Convert image':id==='image-pdf'?'Create PDF':id==='watermark'?'Add watermark':'Remove background'}
+};
+return;
+}
+if(id==='calculator'){let d=$('display');p.querySelectorAll('[data-key]').forEach(b=>b.onclick=()=>{let k=b.dataset.key;if(k==='C')d.value='0';else if(k==='⌫')d.value=d.value.length>1?d.value.slice(0,-1):'0';else if(k==='='){try{d.value=String(safeMath(d.value.replaceAll('÷','/').replaceAll('×','*').replaceAll('−','-')))}catch{d.value='Error'}}else d.value=d.value==='0'?k:d.value+k});return}
+if(id==='word'){const update=()=>{let s=val('text'),trim=s.trim();let words=trim?trim.split(/\s+/u).length:0;let sentences=(s.match(/[.!?]+(?=\s|$)/g)||[]).length;let paras=s.trim()?s.trim().split(/\n\s*\n/).length:0;$('stats').innerHTML=`<div class="row"><div><b>${words}</b><br>Words</div><div><b>${s.length}</b><br>Characters</div><div><b>${s.replace(/\s/g,'').length}</b><br>No spaces</div><div><b>${sentences}</b><br>Sentences</div><div><b>${paras}</b><br>Paragraphs</div></div>`};$('text').oninput=update;$('copy').onclick=()=>copy(val('text'));$('clear').onclick=()=>{$('text').value='';update()};update();return}
+if(id==='qr'){let sc=document.createElement('script');sc.src='https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js';sc.onload=()=>{};document.head.appendChild(sc)}
+const run=()=>{
+try{
+let a,b,n,html='';
+if(id==='scientific'){let e=val('expr').replace(/\^/g,'**').replace(/\bsqrt\(/g,'Math.sqrt(').replace(/\bsin\(/g,'Math.sin(').replace(/\bcos\(/g,'Math.cos(').replace(/\btan\(/g,'Math.tan(').replace(/\blog\(/g,'Math.log10(').replace(/\bln\(/g,'Math.log(');let z=safeMath(e);html=`<b>${z}</b>`}
+else if(id==='percentage'){a=Number(val('num'));b=Number(val('pct'));html=`<b>${a*b/100}</b><small>${b}% of ${a}</small>`}
+else if(id==='discount'){a=Number(val('price'));b=Number(val('pct'));html=`<b>₹${(a*(1-b/100)).toFixed(2)}</b><small>You save ₹${(a*b/100).toFixed(2)}</small>`}
+else if(id==='gst'){a=Number(val('amount'));b=Number(val('rate'));if(val('mode')==='add'){let tax=a*b/100;html=`<b>Total: ₹${(a+tax).toFixed(2)}</b><small>Base ₹${a.toFixed(2)} · GST ₹${tax.toFixed(2)}</small>`}else{let base=a/(1+b/100);html=`<b>Base: ₹${base.toFixed(2)}</b><small>Included GST ₹${(a-base).toFixed(2)} · Total ₹${a.toFixed(2)}</small>`}}
+else if(id==='age'){let d=new Date(val('dob')+'T00:00:00'),e=new Date(val('asof')+'T00:00:00');if(!val('dob')||isNaN(d)||d>e)throw Error('Please enter a valid birth date before the calculation date.');let y=e.getFullYear()-d.getFullYear(),m=e.getMonth()-d.getMonth(),day=e.getDate()-d.getDate();if(day<0){m--;day+=new Date(e.getFullYear(),e.getMonth(),0).getDate()}if(m<0){y--;m+=12}html=`<b>${y} years, ${m} months, ${day} days</b>`}
+else if(id==='date'){let d=new Date(val('start')+'T00:00:00'),e=new Date(val('end')+'T00:00:00');if(!val('start')||!val('end')||isNaN(d)||isNaN(e))throw Error('Enter both dates.');html=`<b>${Math.abs(Math.round((e-d)/86400000))} days</b>`}
+else if(id==='emi'){let P=Number(val('principal')),r=Number(val('interest'))/1200,n=Number(val('months'));if(P<=0||n<=0||r<0)throw Error('Enter positive loan amount and tenure.');let emi=r===0?P/n:P*r*Math.pow(1+r,n)/(Math.pow(1+r,n)-1);html=`<b>Monthly EMI: ₹${emi.toFixed(2)}</b><small>Total payment ₹${(emi*n).toFixed(2)} · Interest ₹${(emi*n-P).toFixed(2)}</small>`}
+else if(id==='profit'){a=Number(val('cost'));b=Number(val('sell'));let profit=b-a;html=`<b>${profit<0?'Loss':'Profit'}: ₹${profit.toFixed(2)}</b><small>Margin: ${b?((profit/b)*100).toFixed(2):'0'}% · Markup: ${a?((profit/a)*100).toFixed(2):'0'}%</small>`}
+else if(id==='average'){let ns=val('numbers').trim().split(/[\s,;]+/).filter(Boolean).map(Number);if(!ns.length||ns.some(x=>!Number.isFinite(x)))throw Error('Enter numbers separated by commas or spaces.');html=`<b>${(ns.reduce((x,y)=>x+y,0)/ns.length).toFixed(4).replace(/\.?0+$/,'')}</b><small>${ns.length} numbers · Sum ${ns.reduce((x,y)=>x+y,0)}</small>`}
+else if(id==='qr'){let text=val('qrtext');if(!text)throw Error('Enter text or a URL.');let preview=$('qrpreview');preview.innerHTML='';if(!window.QRCode){throw Error('QR library is loading. Please click Generate QR again in a moment.')}let size=Math.max(100,Math.min(1000,Number(val('qrsize'))||300));let box=document.createElement('div');preview.appendChild(box);new QRCode(box,{text,width:size,height:size,colorDark:val('qrcolor')||'#172033',colorLight:'#ffffff',correctLevel:QRCode.CorrectLevel.H});setTimeout(()=>{let canvas=box.querySelector('canvas');let img=box.querySelector('img');let data=canvas?canvas.toDataURL('image/png'):img?.src;show(`<b>QR code ready</b><div class="actions"><a class="btn primary" download="quicktools-qr.png" href="${data}">Download PNG</a></div>`);},150)}
+else if(id==='case'){let s=val('text');html=`<pre>${esc(s.toUpperCase())}</pre>`;out=s.toUpperCase()}
+else if(id==='spaces'){out=val('text').replace(/[ \t]+/g,' ').replace(/\n{3,}/g,'\n\n').trim();html=`<pre>${esc(out)}</pre>`}
+else if(id==='duplicates'){out=[...new Set(val('text').split(/\r?\n/))].join('\n');html=`<pre>${esc(out)}</pre>`}
+else if(id==='sort'){out=val('text').split(/\r?\n/).sort((x,y)=>x.localeCompare(y)).join('\n');html=`<pre>${esc(out)}</pre>`}
+else if(id==='reverse'){out=[...val('text')].reverse().join('');html=`<pre>${esc(out)}</pre>`}
+else if(id==='findreplace'){let s=val('text'),f=val('find');if(!f)throw Error('Enter text to find.');out=s.split(f).join(val('replace'));html=`<pre>${esc(out)}</pre>`}
+else if(id==='reading'){let s=val('text'),words=s.trim()?s.trim().split(/\s+/).length:0;html=`<b>${Math.max(1,Math.ceil(words/200))} min</b><small>${words} words at 200 words per minute</small>`}
+else if(id==='slug'){out=val('text').toLowerCase().normalize('NFKD').replace(/[^\w\s-]/g,'').trim().replace(/[\s_-]+/g,'-');html=`<pre>${esc(out)}</pre>`}
+else if(id==='json'){out=JSON.stringify(JSON.parse(val('text')),null,2);html=`<b>Valid JSON</b><pre>${esc(out)}</pre>`}
+else if(id==='base64'){out=val('mode')==='encode'?btoa(unescape(encodeURIComponent(val('text')))):decodeURIComponent(escape(atob(val('text').trim())));html=`<pre>${esc(out)}</pre>`}
+else if(id==='url'){out=val('mode')==='encode'?encodeURIComponent(val('text')):decodeURIComponent(val('text'));html=`<pre>${esc(out)}</pre>`}
+else if(id==='password'){let len=Math.max(8,Math.min(128,Number(val('length'))||16)),chars='abcdefghijkmnopqrstuvwxyzABCDEFGHJKLMNPQRSTUVWXYZ23456789!@#$%&*_-+=';let arr=new Uint32Array(len);crypto.getRandomValues(arr);out=Array.from(arr,x=>chars[x%chars.length]).join('');html=`<b style="font-size:16px">${esc(out)}</b><small>Generated locally in your browser.</small>`}
+else if(id==='lorem'){let count=Math.max(1,Math.min(20,Number(val('count'))||3)),para='Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Aenean eu leo quam. Pellentesque ornare sem lacinia quam venenatis vestibulum.';out=Array(count).fill(para).join('\n\n');html=`<pre>${esc(out)}</pre>`}
+else if(id==='binary'){if(val('mode')==='encode')out=Array.from(new TextEncoder().encode(val('text'))).map(n=>n.toString(2).padStart(8,'0')).join(' ');else{let bins=val('text').trim().split(/\s+/);if(!bins.every(x=>/^[01]{8}$/.test(x)))throw Error('Use 8-bit binary bytes separated by spaces.');out=new TextDecoder().decode(new Uint8Array(bins.map(x=>parseInt(x,2))))}html=`<pre>${esc(out)}</pre>`}
+show(html);if(out!==undefined)p.dataset.output=out;
+}catch(e){show(`<b>Check your input</b><small>${esc(e.message||'Something went wrong.')}</small>`)}
+};let out;
+if($('run'))$('run').onclick=run;
+if($('copy'))$('copy').onclick=()=>copy(p.dataset.output??val('text'));
+if($('clear'))$('clear').onclick=()=>{if($('text'))$('text').value='';if($('result'))$('result').classList.add('hidden');if($('stats'))$('stats').textContent='Start typing to see live counts.';delete p.dataset.output};
+}
+function loadScript(src){return new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>reject(Error('Could not load required library. Check your internet connection.'));document.head.appendChild(s)})}
+function safeMath(expr){if(!/^[0-9+\-*/().%\sA-Za-z_]+$/.test(expr)||/(?:window|document|constructor|__proto__|globalThis|import|eval|Function)/i.test(expr))throw Error('Use a valid math expression.');let allowed=expr.replace(/Math\.(sqrt|sin|cos|tan|log10|log|PI|E)/g,'');if(/[A-Za-z_]/.test(allowed))throw Error('Unsupported function or symbol.');let fn=new Function('"use strict";return ('+expr+')');let x=fn();if(!Number.isFinite(x))throw Error('Result is not a finite number.');return x}
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function copy(s){try{await navigator.clipboard.writeText(s);alert('Copied to clipboard!')}catch{alert('Copy is not available in this browser context. Select and copy the text manually.')}}
+// Render all tools immediately when the page is ready.
+render();
+});
+</script>
+</body></html>
